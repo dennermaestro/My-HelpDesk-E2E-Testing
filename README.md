@@ -107,7 +107,7 @@ The harness is versioned in the repo, so anyone who opens it in Claude Code gets
 - `.mcp.json` registers two servers:
   - **playwright**: drives the browser, in an isolated profile.
   - **qa-tools** (`mcp/`): `api_request` (logs in as `admin` by default; pass `user: "support1"` or `"anonymous"` to test other roles), `db_query` (single read-only `SELECT`, read-only connection, 200-row cap) and `tenant_config`.
-- `CLAUDE.md` holds the QA rules: every tenant, three layers, never write to the DB, evidence, regression test.
+- `AGENTS.md` (imported by `CLAUDE.md`) holds the QA rules: every tenant, three layers, never write to the DB, evidence, regression test.
 - `/qa-check`: a risk-based check of the latest change across every tenant.
 - `/eval-reply`: evaluates the AI assistant over N runs against the rubric.
 
